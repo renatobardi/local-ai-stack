@@ -8,7 +8,10 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.41-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-v0.1.48-black?style=flat)
 ![License](https://img.shields.io/badge/License-MIT-8B1A1A?style=flat)
-
+---
+<div align="center">
+  <img src="local_ai_stack.png" width="100%" alt="Capa do Projeto">
+</div>
 ---
 
 ## 📋 Índice
