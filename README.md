@@ -1,17 +1,22 @@
 # 🤖 Local AI Stack
 
-> Stack completa para chat com **LLMs locais** via Ollama — sem cloud, sem custos de API, sem envio de dados externos.  
-> Backend em **FastAPI** · Frontend em **Streamlit** · Modelo padrão: **Qwen3.5:4b**
+<div align="center">
+  <img src="local_ai_stack.png" width="100%" alt="Capa do Projeto">
+</div>
 
+<div align="center">
+  
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.41-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-v0.1.48-black?style=flat)
 ![License](https://img.shields.io/badge/License-MIT-8B1A1A?style=flat)
----
-<div align="center">
-  <img src="local_ai_stack.png" width="100%" alt="Capa do Projeto">
 </div>
+---
+
+> Stack completa para chat com **LLMs locais** via Ollama — sem cloud, sem custos de API, sem envio de dados externos.  
+> Backend em **FastAPI** · Frontend em **Streamlit** · Modelo padrão: **Qwen3.5:4b**
+---
 
 ## 📋 Índice
 
