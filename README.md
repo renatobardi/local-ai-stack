@@ -12,7 +12,6 @@
 <div align="center">
   <img src="local_ai_stack.png" width="100%" alt="Capa do Projeto">
 </div>
----
 
 ## 📋 Índice
 
